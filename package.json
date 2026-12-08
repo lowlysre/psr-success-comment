@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@types/issue-parser": "^3.0.5",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "fast-check": "^4.11.0",
     "third-party-notices": "^0.1.0",
