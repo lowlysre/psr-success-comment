@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { describe, it } from 'node:test'
-import fc from 'fast-check'
+import * as fc from 'fast-check'
 import { closingParser, marker, renderComment, type CommentContext } from '../src/comment.ts'
 
 const context = (over: Partial<CommentContext> = {}): CommentContext => ({
